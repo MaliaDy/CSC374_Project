@@ -1,0 +1,3 @@
+Selection	View	Channel	Begin Time (s)	End Time (s)	Low Freq (Hz)	High Freq (Hz)	Begin File	Species	Background
+2	Spectrogram 1	1	448.008905200	448.568195900	4421.100	6947.400	2329.36.01x.ACAD3106_20220727_090001.flac	UNMA	
+1	Spectrogram 1	1	299.510388300	300.298896500	3052.600	8315.800	2329.36.01x.ACAD3106_20220727_090001.flac	UNMA	

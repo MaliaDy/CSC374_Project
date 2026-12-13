@@ -1,0 +1,2 @@
+Selection	View	Channel	Begin Time (s)	End Time (s)	Low Freq (Hz)	High Freq (Hz)	Begin File	Species	Background
+1	Spectrogram 1	1	359.114002736	360.345176793	2735.000	5880.300	2357.15.01x.ACAD3005_20220601_070000.flac	YRWA	

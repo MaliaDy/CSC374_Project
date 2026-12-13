@@ -1,0 +1,2 @@
+Selection	View	Channel	Begin Time (s)	End Time (s)	Low Freq (Hz)	High Freq (Hz)	Begin File	Species	Background
+1	Spectrogram 1	1	144.969905043	146.496269202	0.000	2000.000	2316.38.01x.KAWW5208_20220723_070000.flac	CORA	

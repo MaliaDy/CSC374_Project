@@ -1,0 +1,102 @@
+AOU_Code,IsBird,Common_Name,Scientific_Name,Family,N_DatasetACAD,N_DatasetMABI,N_DatasetSIMR
+????,Maybe,Unknown,NA,NA,99,325,164
+EACH,No,Eastern Chipmunk,Tamias striatus,NA,9,170,134
+RESQ,No,Red Squirrel,Tamiasciurus hudsonicus,NA,59,153,187
+UNMA,No,Unknown Mammal,NA,NA,29,232,2
+WTDE,No,White-tailed Deer,Odocoileus virginianus,NA,0,7,0
+BEKI,Yes,Belted Kingfisher,Megaceryle alcyon,Alcedinidae,0,0,1
+BOCH,Yes,Boreal Chickadee,Poecile hudsonicus,Paridae,0,0,1
+COME,Yes,Common Merganser,Mergus merganser,Anatidae,0,1,0
+EATO,Yes,Eastern Towhee,Pipilo erythrophthalmus,Passerellidae,0,1,0
+HOWR,Yes,House Wren,Troglodytes aedon,Troglodytidae,0,0,1
+RTHU,Yes,Ruby-throated Hummingbird,Archilochus colubris,Trochilidae,0,1,0
+COHA,Yes,Cooper's Hawk,Astur cooperii,Accipitridae,0,0,2
+WWCR,Yes,White-winged Crossbill,Loxia leucoptera,Fringillidae,0,0,3
+BOBO,Yes,Bobolink,Dolichonyx oryzivorus,Icteridae,0,2,2
+CMWA,Yes,Cape May Warbler,Setophaga tigrina,Parulidae,1,0,3
+COGR,Yes,Common Grackle,Quiscalus quiscula,Icteridae,5,0,0
+YBCU,Yes,Yellow-billed Cuckoo,Coccyzus americanus,Cuculidae,0,6,0
+GRCA,Yes,Gray Catbird,Dumetella carolinensis,Mimidae,0,0,8
+FISP,Yes,Field Sparrow,Spizella pusilla,Passerellidae,0,9,0
+HERG,Yes,American Herring Gull,Larus smithsonianus,Laridae,10,0,0
+ALFL,Yes,Alder Flycatcher,Empidonax alnorum,Tyrannidae,0,0,12
+CARW,Yes,Carolina Wren,Thryothorus ludovicianus,Troglodytidae,0,12,0
+EVGR,Yes,Evening Grosbeak,Coccothraustes vespertinus,Fringillidae,8,4,1
+HOWA,Yes,Hooded Warbler,Setophaga citrina,Parulidae,0,15,0
+MALL,Yes,Mallard,Anas platyrhynchos,Anatidae,0,6,9
+PRAW,Yes,Prairie Warbler,Setophaga discolor,Parulidae,0,0,15
+UNWO,Yes,Unknown Woodpecker,NA,NA,0,4,11
+HOME,Yes,Hooded Merganser,Lophodytes cucullatus,Anatidae,0,17,0
+ACFL,Yes,Acadian Flycatcher,Empidonax virescens,Tyrannidae,21,0,0
+OSFL,Yes,Olive-sided Flycatcher,Contopus cooperi,Tyrannidae,1,0,20
+CANG,Yes,Canada Geese,Branta canadensis,Anatidae,7,0,15
+COLO,Yes,Common Loon,Gavia immer,Gaviidae,15,0,7
+NOCA,Yes,Northern Cardinal,Cardinalis cardinalis,Cardinalidae,21,2,0
+RUGR,Yes,Ruffed Grouse,Bonasa umbellus,Phasianidae,1,24,3
+WITU,Yes,Wild Turkey,Meleagris gallopavo,Phasianidae,27,0,2
+BADO,Yes,Barred Owl,Strix varia,Strigidae,0,31,1
+SWSP,Yes,Swamp Sparrow,Melospiza georgiana,Passerellidae,0,34,0
+YEWA,Yes,Yellow Warbler,Setophaga petechia,Parulidae,0,39,2
+CHSW,Yes,Chimney Swift,Chaetura pelagica,Apodidae,0,55,2
+EAKI,Yes,Eastern Kingbird,Tyrannus tyrannus,Tyrannidae,0,70,0
+TEWA,Yes,Tennessee Warbler,Leiothlypis peregrina,Parulidae,0,85,0
+BBWA,Yes,Bay-breasted Warbler,Setophaga castanea,Parulidae,15,59,28
+SOSP,Yes,Song Sparrow,Melospiza melodia,Passerellidae,0,43,61
+RECR,Yes,Red Crossbill,Loxia curvirostra,Fringillidae,71,2,36
+CORA,Yes,Common Raven,Corvus corax,Corvidae,3,76,31
+NOFL,Yes,Northern Flicker,Colaptes auratus,Picidae,60,5,47
+BLPW,Yes,Blackpoll Warbler,Setophaga striata,Parulidae,25,88,24
+BWHA,Yes,Broad-winged Hawk,Buteo platypterus,Accipitridae,37,61,48
+CAWA,Yes,Canada Warbler,Cardellina canadensis,Parulidae,8,9,143
+NOWA,Yes,Northern Waterthrush,Parkesia noveboracensis,Parulidae,0,0,178
+CEDW,Yes,Cedar Waxwing,Bombycilla cedrorum,Bombycillidae,95,57,61
+AMRE,Yes,American Redstart,Setophaga ruticilla,Parulidae,73,0,160
+PIWO,Yes,Pileated Woodpecker,Dryocopus pileatus,Picidae,50,160,45
+WBNU,Yes,White-breasted Nuthatch,Sitta carolinensis,Sittidae,44,189,38
+CHSP,Yes,Chipping Sparrow,Spizella passerina,Passerellidae,0,299,13
+NAWA,Yes,Nashville Warbler,Leiothlypis ruficapilla,Parulidae,88,5,234
+LOWA,Yes,Louisiana Waterthrush,Parkesia motacilla,Parulidae,0,296,43
+GCFL,Yes,Great Crested Flycatcher,Myiarchus crinitus,Tyrannidae,1,352,13
+AGOL,Yes,American Goldfinch,Spinus tristis,Fringillidae,262,39,69
+EAPH,Yes,Eastern Phoebe,Sayornis phoebe,Tyrannidae,245,145,0
+LEFL,Yes,Least Flycatcher,Empidonax minimus,Tyrannidae,0,0,442
+DOWO,Yes,Downy Woodpecker,Dryobates pubescens,Picidae,290,51,108
+WTSP,Yes,White-throated Sparrow,Zonotrichia albicollis,Passerellidae,98,275,87
+PUFI,Yes,Purple Finch,Haemorhous purpureus,Fringillidae,357,31,112
+MODO,Yes,Mourning Dove,Zenaida macroura,Columbidae,386,27,115
+MAWA,Yes,Magnolia Warbler,Setophaga magnolia,Parulidae,301,52,301
+INBU,Yes,Indigo Bunting,Passerina cyanea,Cardinalidae,0,542,161
+YBSA,Yes,Yellow-bellied Sapsucker,Sphyrapicus varius,Picidae,8,457,251
+RWBL,Yes,Red-winged Blackbird,Agelaius phoeniceus,Icteridae,644,120,93
+YBFL,Yes,Yellow-bellied Flycatcher,Empidonax flaviventris,Tyrannidae,903,9,7
+TUTI,Yes,Tufted Titmouse,Baeolophus bicolor,Paridae,0,837,112
+HAWO,Yes,Hairy Woodpecker,Dryobates villosus,Picidae,437,477,146
+SWTH,Yes,Swainson's Thrush,Catharus ustulatus,Turdidae,633,96,428
+COYE,Yes,Common Yellowthroat,Geothlypis trichas,Parulidae,485,303,410
+MOWA,Yes,Mourning Warbler,Geothlypis philadelphia,Parulidae,0,1162,269
+RBNU,Yes,Red-breasted Nuthatch,Sitta canadensis,Sittidae,624,516,461
+RBGR,Yes,Rose-breasted Grosbeak,Pheucticus ludovicianus,Cardinalidae,2,1541,79
+NOPA,Yes,Northern Parula,Setophaga americana,Parulidae,734,315,663
+BRCR,Yes,Brown Creeper,Certhia americana,Certhiidae,520,660,581
+BHVI,Yes,Blue-headed Vireo,Vireo solitarius,Vireonidae,939,429,517
+GCKI,Yes,Golden-crowned Kinglet,Regulus satrapa,Regulidae,891,64,1239
+YRWA,Yes,Yellow-rumped Warbler,Setophaga coronata,Parulidae,1232,506,609
+DEJU,Yes,Dark-eyed Junco,Junco hyemalis,Passerellidae,1041,1088,457
+VEER,Yes,Veery,Catharus fuscescens,Turdidae,8,2112,937
+PIWA,Yes,Pine Warbler,Setophaga pinus,Parulidae,7,2568,692
+WIWR,Yes,Winter Wren,Troglodytes hiemalis,Troglodytidae,1349,905,1217
+BAWW,Yes,Black-and-white Warbler,Mniotilta varia,Parulidae,750,2040,704
+BLJA,Yes,Blue Jay,Cyanocitta cristata,Corvidae,876,1778,1120
+SCTA,Yes,Scarlet Tanager,Piranga olivacea,Cardinalidae,336,2969,944
+CSWA,Yes,Chestnut-sided Warbler,Setophaga pensylvanica,Parulidae,4,3628,980
+AMCR,Yes,American Crow,Corvus brachyrhynchos,Corvidae,743,3544,550
+BLBW,Yes,Blackburnian Warbler,Setophaga fusca,Parulidae,679,2640,1617
+AMRO,Yes,American Robin,Turdus migratorius,Turdidae,1382,3243,728
+BCCH,Yes,Black-capped Chickadee,Poecile atricapillus,Paridae,2332,2535,1527
+REVI,Yes,Red-eyed Vireo,Vireo olivaceus,Vireonidae,1070,3546,2108
+BTBW,Yes,Black-throated Blue Warbler,Setophaga caerulescens,Parulidae,307,5094,2586
+WOTH,Yes,Wood Thrush,Hylocichla mustelina,Turdidae,107,7892,595
+EAWP,Yes,Eastern Wood pewee,Contopus virens,Tyrannidae,970,8093,2059
+BTNW,Yes,Black-throated Green Warbler,Setophaga virens,Parulidae,6914,6133,5329
+HETH,Yes,Hermit Thrush,Catharus guttatus,Turdidae,7184,5661,5782
+OVEN,Yes,Ovenbird,Seiurus aurocapilla,Parulidae,6158,18072,6908

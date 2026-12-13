@@ -1,0 +1,46 @@
+ColumnName,Description
+,
+site_metadata.csv,
+ParkID,"Park identifier for recording location. There are four parks: ACAD, HBEF, KAWW, and MABI)"
+SiteID,Site identifier for recording location (e.g. MABI1001)
+Latitude,Latitude of recording location in decimal format (WGS84)
+Longitude,Longitude of recording location in decomal format (WGS84)
+N_Rec_10min,number of 10-minute recording from the recording location in the collection.
+Recorded_in_2022,yes/no: Indicates whether an ARU was deployed at the site in year 2022.
+Recorded_in_2023,yes/no: Indicates whether an ARU was deployed at the site in year 2023.
+,
+recording_metadata.csv,
+Dataset_ID,"Dataset identifier for the recording. The three datasets in the collection: datasetACAD, DatasetMABI, and DatasetSIMR"
+ItemID,Unique identifier for the 10-miute recording.
+Recording_FileName,Filename of the recording
+Annotation_FileName,Filename of the associated annotation text file
+Year,Year of collection of recording (format: YYYY)
+Date,Date of collection of recording (format: YYYYMMDD)
+Time,Time of collection of recording (format: HHMM)
+SiteID,Site identifier representing recording location
+ParkID,"Park identifier for recording location. There are four parks: ACAD, HBEF, KAWW, and MABI)"
+Round1_Annotator,Unique ID for Annotator and their experience level (Experienced/Beginner) for first round of annotations. Beginner annotators were amateur birders. Experienced annotators have field experience conducting point-count surveys in the study area.
+Round2_Annotator,Unique ID for the annotator and their experience level for the 2nd round of annotations. The annotations were reviewed by experienced birders.
+Round3_Annotator,Unique ID for the annotator and their experience level for the final round of annotations. The annotations were reviewed by experienced birders. 3rd round of review was performed by annotators who were not involved in first two passes. 
+,
+species_metadata.csv,
+AOU_Code,4-letter code of the species used in labeling vocalization in annotations text file.
+IsBird,A boolean indicator whether the vocalization is a bird species or not. Unidentified vocalization may or may not be bird species.
+Common_Name,common name of the species
+Scientific_Name,Scientific name of the species (eBird checklist 2021)
+Family,Taxonomic family of the species
+N_DatasetACAD,Number of annotations for respective species in DatasetACAD
+N_DatasetMABI,Number of annotations for respective species in DatasetMABI
+N_DatasetSIMR,Number of annotations for respective species in DatasetSIMR
+,
+Annotation selection text file (e.g. 5002.01.01x.MABI1002_20220520_060000.txt),
+Selection,Unique identifier for each annotation box in the annotation file. This Identifier is randomly assigned based on the order that annotation was added to the file in annotation process.
+View,"RavenPro1.6 specific field representing the ""view"" when the annotation was created. It is ""Spectrogram"" view for all the annotation files"
+Channel,"RavenPro1.6 speciefic field representing audio channel number for the annotation. Channel is ""1"" for all our recordings because all recordings were made using one omnidirectional microphone on the recorder."
+Begin Time (s),"Begin Time (in seconds) of an annotation box representing an acoustic event, measured from the start of the audio file."
+End Time (s),"End Time (in seconds) of an annotation box representing an acoustic event, measured from the start of the audio file."
+Low Freq (Hz),Lower frequency bound (Hz) of the annotation box for an acoustic event. Includes a small padding margin for spectrogram visibility; not the true minimum frequency of the event.
+High Freq (Hz),Higher frequency bound (Hz) of the annotation box for an acoustic event. Includes a small padding margin for spectrogram visibility; not the true maximum frequency of the event.
+Begin File,Filename of the 10-minute recording
+Species,4-letter AOU code of the species that produced the annotated acoustic event.
+Background,"The miscellaneous field captures additional context about the acoustic event. May include (i) four-letter species codes for other vocalizing species in the background, (ii) indication of elevated background noise (e.g., “1”), and (iii) occasional labels of the focal acoustic event type (e.g., call or drum). Content of this column is incidental and not standardized."
